@@ -1,0 +1,20 @@
+{
+  "name": "metaspn_engine",
+  "package": "metaspn-engine",
+  "version": "1.0.0",
+  "title": "مكتبة metaspn_engine — مكتبة metaspn_engine للغة APL للغة APL",
+  "description": "مكتبة metaspn_engine للغة APL. كلمات عربية للغة APL تلف حزمة metaspn_engine.",
+  "entry": "metaspn_engine_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "metaspn-engine"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "metaspn_engine"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-metaspn_engine"
+}
